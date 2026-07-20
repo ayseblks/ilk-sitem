@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Benim ilk sitem</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- MENÜ -->
+     <div class="menu">
+        <a href="index.html" class="aktif">Ana sayfa</a>
+        <a href="hakkimda.html">Hakkımda</a>
+        <a href="projelerim.html">Projelerim</a>
+     </div>
+    <h1>Merhaba Dünya!</h1>
+    <h1>Benim adım Ayşe</h1>
+    <p>Web tasarım öğreniyorum</p>
+    <p id="tarih"></p>
+    <img src="benim-foto.jpg" alt="Ben Ayşe" width="300" style="border-radius: 20px; box-shadow: 0 4px 15px rgba(0,0,0,0.2);">
+    <br><br>
+    <button onclick="alert('Ayşeyi tebrik et! 💫')" style="background-color: #8e44ad; color: white; padding: 20px 40px; border-radius: 20px; cursor: pointer;">Tıkla Bana</button>
+    <p>
+        <a href="https://google.com" style="color: #31bb0e; font-weight: bold; text-decoration: none; font-size: 18px;">Google'a git</a>
+    </p>
+    <h2 style="color: #9f0a36; text-align: center;">Öğrendiklerim</h2>
+    <ul style="text-align: center; list-style-position: inside;">
+        <li>Renk geçişli arkaplan</li>
+        <li>Resim ekleme</li>
+        <li>Buton ve mesaj</li>
+        <li>Link ekleme</li>
+    </ul>
+<script>
+    // Bugunun tarihini al
+    const bugun = new Date();
+
+    // Gun, ay, yil al
+    const gun = bugun.getDate();
+    const ay = bugun.getMonth(); // +1 YAPMA! direkt 0'dan başlıyor
+    const yil = bugun.getFullYear();
+
+    // Ay isimleri
+    const ayIsimleri = ["Ocak", "Subat", "Mart", "Nisan", "Mayis", "Haziran",
+    "Temmuz", "Agustos", "Eylul", "Ekim", "Kasim", "Aralik"];
+
+    // Sayfaya yaz
+    document.getElementById("tarih").innerText = `Bugun tarih: ${gun} ${ayIsimleri[ay]} ${yil}`;
+</script>
+<footer style="margin-top: 50px; padding: 20px; color: #068364; border-top: 2px solid #0e4270;">
+    <p>© 2026 Ayşe'nin Sitesi. Tüm hakları saklıdır 💚</p>
+</footer>
+ </body>
+</html>

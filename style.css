@@ -1,0 +1,51 @@
+body {
+    font-family: Arial;
+    text-align: center;
+}
+@keyframes kaydir {
+    from {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+h1 {
+    color: #770873;
+    animation: kaydir 2s ease-out;
+}
+.menu {
+    margin-bottom: 30px;
+}
+.menu a {
+    color: blanchedalmond;
+    background: #830636;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 10px;
+    margin: 5px;
+    display: inline-block;
+}
+.menu a:hover {
+    background: #a12571;
+    transform: scale(1.1);
+}
+.menu a.aktif {
+    background: #0b966f;
+    font-weight: bold;
+}
+@media (max-width: 600px) {
+    .menu a {
+        display: block;
+        margin: 8px auto;
+        width: 80%;
+    }
+    h1 {
+        font-size: 24px;
+    }
+    body {
+        padding: 10px;
+    }
+}
